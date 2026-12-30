@@ -8,4 +8,4 @@ Splitted from [lls-manager(LBS fork)](https://github.com/Lazy-Bing-Server/lls-ma
 
 Set `enabled` to true to enable this plugin
 
-Set `tablist-update-interval` to change tab list update interval in milliseconds
+Player joins, server switches and disconnects are synchronized immediately through Velocity events. Set `tablist-update-interval` to change the interval (in milliseconds) of the background latency refresh and reconciliation task.

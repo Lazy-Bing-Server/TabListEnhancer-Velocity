@@ -1,3 +1,4 @@
 enabled: true
-# in milliseconds
+# Background latency refresh / reconciliation interval in milliseconds.
+# Player joins, server switches and disconnects update the tab list immediately.
 tablist-update-interval: 500
